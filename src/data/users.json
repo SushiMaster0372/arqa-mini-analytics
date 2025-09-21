@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "USER-001",
+      "name": "Admin User",
+      "email": "admin@arqa.kz",
+      "role": "admin"
+    },
+    {
+      "id": "USER-002",
+      "name": "Viewer User",
+      "email": "viewer@arqa.kz",
+      "role": "viewer"
+    }
+  ]
+}

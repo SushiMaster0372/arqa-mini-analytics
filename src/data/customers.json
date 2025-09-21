@@ -1,0 +1,59 @@
+{
+  "customers": [
+    {
+      "id": "CUS-001",
+      "name": "Aigerim Kazbekova",
+      "email": "aigerim.k@example.com",
+      "city": "Алматы",
+      "ltv": 245000,
+      "ordersCount": 6,
+      "firstOrderDate": "2024-03-15",
+      "lastOrderDate": "2025-09-20",
+      "phone": "+7 777 123 4567"
+    },
+    {
+      "id": "CUS-002",
+      "name": "Daniyar Suleimenov",
+      "email": "daniyar.s@example.com",
+      "city": "Астана",
+      "ltv": 156000,
+      "ordersCount": 4,
+      "firstOrderDate": "2024-06-20",
+      "lastOrderDate": "2025-09-19",
+      "phone": "+7 701 234 5678"
+    },
+    {
+      "id": "CUS-003",
+      "name": "Aida Nurkenova",
+      "email": "aida.n@example.com",
+      "city": "Алматы",
+      "ltv": 320000,
+      "ordersCount": 3,
+      "firstOrderDate": "2024-12-10",
+      "lastOrderDate": "2025-09-18",
+      "phone": "+7 747 345 6789"
+    },
+    {
+      "id": "CUS-004",
+      "name": "Arman Tolegenov",
+      "email": "arman.t@example.com",
+      "city": "Шымкент",
+      "ltv": 28000,
+      "ordersCount": 1,
+      "firstOrderDate": "2025-09-17",
+      "lastOrderDate": "2025-09-17",
+      "phone": "+7 775 456 7890"
+    },
+    {
+      "id": "CUS-005",
+      "name": "Laura Omarova",
+      "email": "laura.o@example.com",
+      "city": "Астана",
+      "ltv": 85000,
+      "ordersCount": 2,
+      "firstOrderDate": "2025-01-08",
+      "lastOrderDate": "2025-07-22",
+      "phone": "+7 702 567 8901"
+    }
+  ]
+}
