@@ -10,7 +10,6 @@ export const metadata: Metadata = {
   description: 'Мини-приложение для аналитики продаж',
   keywords: ['аналитика', 'продажи', 'дашборд', 'ARQA'],
   authors: [{ name: 'ARQA Team' }],
-  viewport: 'width=device-width, initial-scale=1',
 }
 
 export default function RootLayout({

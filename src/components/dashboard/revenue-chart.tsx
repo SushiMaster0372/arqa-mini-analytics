@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import {
   LineChart,
   Line,
@@ -28,6 +28,12 @@ type ChartType = 'line' | 'bar'
 
 // Компонент загрузки
 function ChartSkeleton() {
+  const [heights, setHeights] = React.useState<number[]>([])
+
+  useEffect(() => {
+    setHeights(Array.from({ length: 7 }, () => Math.random() * 200 + 50))
+  }, [])
+
   return (
     <div className="h-[350px] w-full flex items-center justify-center">
       <div className="space-y-4 w-full">
@@ -36,7 +42,7 @@ function ChartSkeleton() {
             <div
               key={i}
               className="w-8 bg-gray-200 rounded animate-pulse"
-              style={{ height: Math.random() * 200 + 50 }}
+              style={{ height: heights[i] ?? 100 }}
             />
           ))}
         </div>
